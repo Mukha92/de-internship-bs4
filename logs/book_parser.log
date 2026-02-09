@@ -1,0 +1,25 @@
+2026-02-09 13:18:51 - src.parsers.book_parser - INFO - Данные сохранены: data\csv\all_books_async.csv, data\txt\all_books_async.txt
+2026-02-09 13:18:51 - src.parsers.book_parser - INFO - Парсинг завершен за 3.80 сек. Всего книг: 43
+2026-02-09 13:31:32 - src.parsers.book_parser - INFO - Получение списка категорий...
+2026-02-09 13:31:33 - src.parsers.book_parser - INFO - Найдено категорий: 50
+2026-02-09 13:35:12 - src.parsers.book_parser - INFO - Данные сохранены: data\csv\all_books_async.csv, data\txt\all_books_async.txt
+2026-02-09 13:35:12 - src.parsers.book_parser - INFO - Парсинг завершен за 219.61 сек. Всего книг: 1000
+2026-02-09 14:58:39 - src.parsers.book_parser - INFO - Получение списка категорий...
+2026-02-09 14:58:40 - src.parsers.book_parser - INFO - Найдено категорий: 50
+2026-02-09 15:02:13 - src.parsers.book_parser - ERROR - Ошибка страницы 1: 
+2026-02-09 15:02:35 - src.parsers.book_parser - ERROR - Ошибка страницы 1: 
+2026-02-09 15:02:57 - src.parsers.book_parser - ERROR - Ошибка страницы 1: 
+2026-02-09 15:03:19 - src.parsers.book_parser - ERROR - Ошибка страницы 1: 
+2026-02-09 15:03:41 - src.parsers.book_parser - ERROR - Ошибка страницы 1: 
+2026-02-09 15:04:03 - src.parsers.book_parser - ERROR - Ошибка страницы 1: 
+2026-02-09 15:04:25 - src.parsers.book_parser - ERROR - Ошибка страницы 1: 
+2026-02-09 15:04:47 - src.parsers.book_parser - ERROR - Ошибка страницы 1: 
+2026-02-09 15:05:09 - src.parsers.book_parser - ERROR - Ошибка страницы 1: 
+2026-02-09 15:05:31 - src.parsers.book_parser - ERROR - Ошибка страницы 1: 
+2026-02-09 15:05:53 - src.parsers.book_parser - ERROR - Ошибка страницы 1: 
+2026-02-09 15:06:15 - src.parsers.book_parser - ERROR - Ошибка страницы 1: 
+2026-02-09 15:06:37 - src.parsers.book_parser - ERROR - Ошибка страницы 1: 
+2026-02-09 15:09:46 - src.parsers.book_parser - INFO - Получение списка категорий...
+2026-02-09 15:09:47 - src.parsers.book_parser - INFO - Найдено категорий: 50
+2026-02-09 15:13:20 - src.parsers.book_parser - INFO - Данные сохранены: data\csv\all_books_async.csv, data\txt\all_books_async.txt
+2026-02-09 15:13:20 - src.parsers.book_parser - INFO - Парсинг завершен за 214.05 сек. Всего книг: 1000

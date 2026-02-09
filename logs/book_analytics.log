@@ -1,0 +1,12 @@
+2026-02-09 13:18:51 - src.analytics.book_analytics - INFO - Загрузка данных из data\csv\all_books_async.csv
+2026-02-09 13:18:51 - src.analytics.book_analytics - INFO - Анализ данных...
+2026-02-09 13:18:51 - src.analytics.book_analytics - INFO - Отчет сохранен: reports\analytics\analytics_report.txt
+2026-02-09 13:18:51 - src.analytics.book_analytics - INFO - Аналитика завершена успешно
+2026-02-09 13:35:12 - src.analytics.book_analytics - INFO - Загрузка данных из data\csv\all_books_async.csv
+2026-02-09 13:35:12 - src.analytics.book_analytics - INFO - Анализ данных...
+2026-02-09 13:35:12 - src.analytics.book_analytics - INFO - Отчет сохранен: reports\analytics\analytics_report.txt
+2026-02-09 13:35:12 - src.analytics.book_analytics - INFO - Аналитика завершена успешно
+2026-02-09 15:13:20 - src.analytics.book_analytics - INFO - Загрузка данных из data\csv\all_books_async.csv
+2026-02-09 15:13:20 - src.analytics.book_analytics - INFO - Анализ данных...
+2026-02-09 15:13:20 - src.analytics.book_analytics - INFO - Отчет сохранен: reports\analytics\analytics_report.txt
+2026-02-09 15:13:20 - src.analytics.book_analytics - INFO - Аналитика завершена успешно
