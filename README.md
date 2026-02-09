@@ -1,4 +1,4 @@
-# 📚 Book-ETL-Pipeline
+# 📚 Book ETL Pipeline
 
 Система автоматизированного сбора, анализа и сохранения информации о книгах с сайта [books.toscrape.com](https://books.toscrape.com).
 
